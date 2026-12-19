@@ -1,0 +1,5 @@
+pymc==5.25.1
+arviz==0.22.0
+numpy<3
+pandas
+matplotlib

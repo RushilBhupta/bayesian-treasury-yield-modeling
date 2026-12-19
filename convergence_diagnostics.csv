@@ -1,0 +1,5 @@
+run,retained_draws,max_rhat,min_bulk_ess,min_tail_ess
+pilot,2000,1.19,15,27
+extended,6000,1.32,11,32
+regularized_test,2000,1.01,319,379
+regularized_final,8000,1.00,1258,1482
